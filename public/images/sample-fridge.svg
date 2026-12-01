@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9FBF8"/><stop offset="1" stop-color="#DCE8D9"/></linearGradient>
+<linearGradient id="shelf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9DDC6"/><stop offset="1" stop-color="#A9C5A7"/></linearGradient></defs>
+<rect width="1200" height="900" fill="#E4E9E0"/>
+<rect x="60" y="40" width="1080" height="820" rx="48" fill="url(#bg)" stroke="#BFD0BB" stroke-width="10"/>
+<rect x="820" y="70" width="290" height="760" rx="32" fill="#F1F6EF" stroke="#D3E0CF" stroke-width="4"/>
+<rect x="100" y="280" width="680" height="16" rx="8" fill="url(#shelf)"/>
+<text x="150" y="260" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥛</text>
+<text x="315" y="260" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧀</text>
+<text x="480" y="260" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥣</text>
+<text x="645" y="260" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧈</text>
+<rect x="100" y="460" width="680" height="16" rx="8" fill="url(#shelf)"/>
+<text x="150" y="440" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍅</text>
+<text x="315" y="440" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥕</text>
+<text x="480" y="440" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🫑</text>
+<text x="645" y="440" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍄</text>
+<rect x="100" y="640" width="680" height="16" rx="8" fill="url(#shelf)"/>
+<text x="150" y="620" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥦</text>
+<text x="315" y="620" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥬</text>
+<text x="480" y="620" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥗</text>
+<text x="645" y="620" font-size="96" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧅</text>
+<rect x="100" y="690" width="680" height="130" rx="24" fill="#FFFFFF" fill-opacity=".7"/>
+<text x="150" y="790" font-size="90" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍎</text>
+<text x="315" y="790" font-size="90" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍋</text>
+<text x="480" y="790" font-size="90" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍓</text>
+<text x="645" y="790" font-size="90" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍞</text>
+<text x="850" y="170" font-size="84" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥚</text>
+<text x="970" y="170" font-size="84" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🧃</text>
+<text x="850" y="340" font-size="84" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥫</text>
+<text x="970" y="340" font-size="84" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🍗</text>
+<text x="850" y="510" font-size="84" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif">🥒</text>
+</svg>

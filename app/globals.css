@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body { background: #F7F7F2; color: #202820; }
+body { font-feature-settings: 'cv11', 'ss01'; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+* { -webkit-tap-highlight-color: transparent; }
+::selection { background: #A9C5A7; }
+
+@layer components {
+  .tabular { font-variant-numeric: tabular-nums; }
+  .dialog-overlay { @apply fixed inset-0 z-[60] bg-ink/30 backdrop-blur-[2px] animate-overlayIn; }
+  .dialog-content { @apply fixed left-1/2 top-1/2 z-[61] max-h-[90vh] w-[calc(100vw-2rem)] -translate-x-1/2 -translate-y-1/2 overflow-y-auto rounded-3xl border border-line bg-white p-6 shadow-lift animate-dialogIn; }
+  .focus-ring { @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/40 focus-visible:ring-offset-2 focus-visible:ring-offset-canvas; }
+  .fridge-shell { background: linear-gradient(180deg, #F2F6F1 0%, #E6EDE4 100%); }
+  .fridge-inner { background: radial-gradient(120% 80% at 50% 0%, #FFFFFF 0%, #F4F8F3 60%, #EAF1E8 100%); box-shadow: inset 0 2px 12px rgba(49,92,69,0.08); }
+  .glass-shelf { background: linear-gradient(180deg, rgba(169,197,167,0.55), rgba(169,197,167,0.15)); height: 6px; border-radius: 3px; box-shadow: 0 6px 10px -6px rgba(49,92,69,0.25); }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
